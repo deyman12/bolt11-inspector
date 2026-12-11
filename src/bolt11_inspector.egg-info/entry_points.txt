@@ -1,0 +1,2 @@
+[console_scripts]
+bolt11-inspector = bolt11_inspector.cli:main
